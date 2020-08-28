@@ -16,6 +16,24 @@ The analysis has been performed in three steps:
 * Writing the python code,
 * Running the python code and displaying the plots.
 
-Screenshot of my Github repository:
+### Screenshot of my Github repository:
 
 ![](https://github.com/dmf49/CS5542/blob/master/img1.PNG)
+
+### Screenshot of the code
+
+![](https://github.com/dmf49/CS5542/blob/master/lab1_code.PNG)
+
+
+### Screenshot of the data analysis tasks 
+
+
+![](https://github.com/dmf49/CS5542/blob/master/lab1_task1.PNG) 
+
+![](https://github.com/dmf49/CS5542/blob/master/Lab1_task2.PNG)
+
+![](https://github.com/dmf49/CS5542/blob/master/Lab1_task3.PNG)
+
+![](https://github.com/dmf49/CS5542/blob/master/Lab1_task4.PNG)
+
+![](https://github.com/dmf49/CS5542/blob/master/Lab1_task5.PNG)
